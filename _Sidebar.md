@@ -1,6 +1,7 @@
 # Content of wiki
 
-* [Project task](https://github.com/HeinPauwelyn/SmartBox/wiki)
+* [[Home]]
+* [[Project task]]
 * [[Possible solutions]]
 * [[Documentation]]
 * [[Sources]]
