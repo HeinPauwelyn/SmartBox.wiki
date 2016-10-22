@@ -1,5 +1,3 @@
-# Project task
-
 Smart box which make it possible to send "sensitive documents". We should be able to track this constant. In addition, only the box may open when it arrives received on the location and code via our smartphone with which we can open the box. Other unlock methods are also possible. You may think about it there.
 
 ## Hardware technologies
