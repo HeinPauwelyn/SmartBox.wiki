@@ -8,6 +8,7 @@ Smart box which make it possible to send "sensitive documents". We should be abl
 - [ ] [Estimote Beacons][2]
 - [ ] [KNX][1]
 - [ ] [OPC][4]
+- [x] Bluetooth
 - [ ] Own proposals?
 - [ ] ...
 
