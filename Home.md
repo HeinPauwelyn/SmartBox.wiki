@@ -36,8 +36,6 @@ Smart box which make it possible to send "sensitive documents". We should be abl
 
 ## Content of wiki
 
-* [[Home]]
-* [[Project task]]
 * [[Mogelijke oplossingen]]
-* [[Documentation]]
-* [[Sources]]
+* [[Documentatie]]
+* [[Bronnen]]
