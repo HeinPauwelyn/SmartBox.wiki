@@ -1,5 +1,3 @@
-# Mogelijke oplossingen
-
 Er zijn twee mogelijke oplossingen voor dit probleem. Een eerste oplossing staat op onderstaand schema.
 
 ## Oplossing één
