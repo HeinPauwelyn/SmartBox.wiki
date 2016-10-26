@@ -2,6 +2,6 @@
 
 * [[Home]]
 * [[Project task]]
-* [[Possible solutions]]
+* [[Mogelijke oplossingen]]
 * [[Documentation]]
 * [[Sources]]
