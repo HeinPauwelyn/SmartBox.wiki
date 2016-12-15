@@ -40,4 +40,3 @@ Smart box which make it possible to send "sensitive documents". We should be abl
 
 * [[Mogelijke oplossingen]]
 * [[Documentatie]]
-* [[Bronnen]]
