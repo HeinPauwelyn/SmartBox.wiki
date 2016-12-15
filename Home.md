@@ -2,7 +2,7 @@ Smart box which make it possible to send "sensitive documents". We should be abl
 
 ## Hardware technologies
 
-- [x] [RaspberryPi][10]
+- [ ] [RaspberryPi][10]
 - [x] [Arduino][11]
 - [x] [LoRa][3]
 - [ ] [Estimote Beacons][2]
@@ -18,8 +18,9 @@ Smart box which make it possible to send "sensitive documents". We should be abl
   - [x] [Azure][5]
   - [ ] [Amazon AWS][6]
 - Backend
-  - [x] [ASP.NET MVC][7]
+  - [ ] [ASP.NET MVC][7]
   - [ ] [Node.JS][8]
+  - [x] PHP
 - Mobile App
   - [x] [Xamarin][9]
 
