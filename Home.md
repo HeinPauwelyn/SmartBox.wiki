@@ -22,7 +22,8 @@ Smart box which make it possible to send "sensitive documents". We should be abl
   - [ ] [Node.JS][8]
   - [x] PHP
 - Mobile App
-  - [x] [Xamarin][9]
+  - [ ] [Xamarin][9]
+  - [x] UWP
 
 [1]: https://www.knx.org/knx-en/index.php
 [2]: http://estimote.com/
